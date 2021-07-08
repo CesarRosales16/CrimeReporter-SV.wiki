@@ -4,4 +4,4 @@ _CrimeReporter-SV_ es sitio web que despliega visualmente por medio de mapas e i
 
 ## Contenidos
 
-✒️[Manual de Usuario](https://github.com/CesarRosales16/CrimeReporter-SV/wiki/Manual-de-Usuario)
+✒️[Manual de Usuario](https://github.com/CesarRosales16/CrimeReporter-SV/wiki/Manual-de-Usuario%F0%9F%A4%96)
