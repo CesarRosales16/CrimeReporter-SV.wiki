@@ -6,8 +6,6 @@
     
 </p>
 
-# Manual de Usuario 
-
 ### Página Preloader 
 
 <img src=" https://github.com/CesarRosales16/CrimeReporter-SV/blob/documentacion/img/preloader.jpg" alt="Preloader" width="auto" height="auto">
