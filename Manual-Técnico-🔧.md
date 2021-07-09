@@ -48,8 +48,10 @@ El objetivo de este tipo de algoritmo es encontrar un hiperplano en un espacio n
 ## 1.2 Support-Vector Regression (SVR)
 La idea básica de SVR es encontrar la línea de mejor ajuste. En SVR, la línea de mejor ajuste es el hiperplano que tiene el máximo número de puntos. Similar a como se puede apreciar en la imagen:
 
-![Support Vector Regression (SVR). Imagen de Semspirit](https://github.com/CesarRosales16/CrimeReporter-SV/blob/main/img/SVR-model.gif)
 
+<p align="center">
+  <img src="https://github.com/CesarRosales16/CrimeReporter-SV/blob/main/img/SVR-model.gif" alt="Support Vector Regression (SVR). Imagen de Semspirit"/>
+</p>
 
 **Support Vector Regression (SVR). _Imagen de referencia de:_** [Sem Spirit](http://www.semspirit.com/artificial-intelligence/machine-learning/regression/support-vector-regression/support-vector-regression-in-r/) 
 
