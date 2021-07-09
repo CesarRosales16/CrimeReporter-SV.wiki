@@ -234,7 +234,7 @@ import joblib
 rbf = joblib.load("model/modelo_rbf.pkl")
 mun = joblib.load("model/encode_mun.pkl")
 ```
-Para el enrutamiento se tienen dos rutas `\` que renderiza la vista con el mapa interactivo de homicidios y la ruta `\predict` que es donde se realizan los trabajos de predicción al solicitarlo:
+Para el enrutamiento se tienen dos rutas `/` que renderiza la vista con el mapa interactivo de homicidios y la ruta `/predict` que es donde se realizan los trabajos de predicción al solicitarlo:
 ```python
 @app.route('/')
 def index():
