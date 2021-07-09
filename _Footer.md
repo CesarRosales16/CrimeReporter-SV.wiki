@@ -1,1 +1,0 @@
-![Support Vector Regression (SVR). Image de Semspirit](http://www.semspirit.com//wp-content/uploads/sites/17154/2017/10/R-SVR-model-capture-800x450-compress-50.gif)
