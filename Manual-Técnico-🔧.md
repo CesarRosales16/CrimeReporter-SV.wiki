@@ -17,7 +17,7 @@ El objetivo de este tipo de algoritmo es encontrar un hiperplano en un espacio n
 
 **2. Núcleo:** En inglés kernel, es un conjunto de funciones matemáticas que toma los valores de entrada y los transforma en la forma requerida. Generalmente se utilizan para encontrar un hiperplano en el espacio dimensional superior. Los núcleos más utilizados son el lineal (linear), el polinómico (poly), la función de base radial (rbf), por sus siglas en ingles, y el sigmoide. Por defecto, se utiliza el RBF como núcleo y cada uno se utiliza en función del conjunto de datos.
 
-**3. Líneas límite:** Son las dos líneas que se dibujan alrededor del hiperplano a una distancia de _**ε**_ (épsilon). Se utiliza para crear un margen entre los puntos de datos.
+**3. Líneas límite:** Son las dos líneas que se dibujan alrededor del hiperplano a una distancia de `ε` (épsilon). Se utiliza para crear un margen entre los puntos de datos.
 
 ## 1.2 Support-Vector Regression (SVR)
 La idea básica de SVR es encontrar la línea de mejor ajuste. En SVR, la línea de mejor ajuste es el hiperplano que tiene el máximo número de puntos. Similar a como se puede apreciar en la imagen:
@@ -26,7 +26,7 @@ La idea básica de SVR es encontrar la línea de mejor ajuste. En SVR, la línea
 
 **Support Vector Regression (SVR). _Imagen de referencia de:_** [Sem Spirit](http://www.semspirit.com/artificial-intelligence/machine-learning/regression/support-vector-regression/support-vector-regression-in-r/)
 
-A diferencia de otros modelos de regresión que tratan de minimizar el error entre el valor real y el predicho, el SVR trata de ajustar la mejor línea dentro de un valor límite. El valor del límite es la distancia entre el hiperplano y la línea límite. La complejidad del tiempo de ajuste de SVR es más que cuadrática [ ![O(f(n))>O(n^2)](https://chart.apis.google.com/chart?cht=tx&chl=O(f(n))%3EO(n^2)) ] `O(f(n)) > O(n^2)` con el número de muestras, lo que hace que sea difícil de escalar a conjuntos de datos con más de de 10,000 resgistros, según la propia documentación de `scikit-learn`.
+A diferencia de otros modelos de regresión que tratan de minimizar el error entre el valor real y el predicho, el SVR trata de ajustar la mejor línea dentro de un valor límite. El valor del límite es la distancia entre el hiperplano y la línea límite. La complejidad del tiempo de ajuste de SVR es más que cuadrática `O(f(n)) > O(n^2)` con el número de muestras, lo que hace que sea difícil de escalar a conjuntos de datos con más de de 10,000 resgistros, según la propia documentación de `scikit-learn`.
 
 Para conjuntos de datos grandes, se utiliza el SVR lineal o el regresor SGD. El SVR lineal proporciona una implementación más rápida que el SVR, pero sólo considera el núcleo lineal, lo cual no es muy útil para problemas cuya tendencia tiene poca o nula linealidad.
 
