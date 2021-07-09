@@ -53,7 +53,10 @@ La idea básica de SVR es encontrar la línea de mejor ajuste. En SVR, la línea
   <img src="https://github.com/CesarRosales16/CrimeReporter-SV/blob/main/img/SVR-model.gif" alt="Support Vector Regression (SVR). Imagen de Semspirit"/>
 </p>
 
-**Support Vector Regression (SVR). _Imagen de referencia de:_** [Sem Spirit](http://www.semspirit.com/artificial-intelligence/machine-learning/regression/support-vector-regression/support-vector-regression-in-r/) 
+<p align="center">Support Vector Regression (SVR). Imagen de referencia de:
+<a href="http://www.semspirit.com/artificial-intelligence/machine-learning/regression/support-vector-regression/support-vector-regression-in-r/">Sem Spirit</a>.
+</p>
+
 
 
 A diferencia de otros modelos de regresión que tratan de minimizar el error entre el valor real y el predicho, el SVR trata de ajustar la mejor línea dentro de un valor límite. El valor del límite es la distancia entre el hiperplano y la línea límite. La complejidad del tiempo de ajuste de SVR es más que cuadrática `O(f(n)) > O(n^2)` con el número de muestras, lo que hace que sea difícil de escalar a conjuntos de datos con más de de 10,000 resgistros, según la propia documentación de `scikit-learn`.
