@@ -7,9 +7,9 @@
 
 ## Índice
 
-1. [Bases teóricas ](https://github.com/CesarRosales16/CrimeReporter-SV/wiki/Manual-T%C3%A9cnico-%F0%9F%94%A7/_edit#1-bases-te%C3%B3ricas)
+1. [Bases teóricas ](https://github.com/CesarRosales16/CrimeReporter-SV/wiki/Manual-T%C3%A9cnico-%F0%9F%94%A7/#1-bases-te%C3%B3ricas)
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1. [Suport Vector Machine (SVM)](https://github.com/CesarRosales16/CrimeReporter-SV/wiki/Manual-T%C3%A9cnico-%F0%9F%94%A7/_edit#11-suport-vector-machine-svm)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1.1. [Suport Vector Machine (SVM)](https://github.com/CesarRosales16/CrimeReporter-SV/wiki/Manual-T%C3%A9cnico-%F0%9F%94%A7/#11-suport-vector-machine-svm)
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - [**Hiperparametros en SVR.**](https://github.com/CesarRosales16/CrimeReporter-SV/wiki/Manual-T%C3%A9cnico-%F0%9F%94%A7/_edit#hiperparametros-en-svr)
 
